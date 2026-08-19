@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0"><title>Search Trains | Vyshnavi Railways</title><link rel="stylesheet" href="css/styles.css"></head>
+<body><header class="nav"><a class="logo" href="index.html"><span>VR</span> VYSHNAVI <i>RAILWAYS</i></a><nav><a href="index.html">Home</a><a class="active" href="search.html">Search Trains</a><a href="services.html">Services</a><a href="info.html">Railway Info</a><a href="booking.html">Booking</a><a href="gallery.html">Gallery</a><a href="contact.html">Contact</a></nav><a class="nav-login" href="login.html">Login ↗</a></header>
+<main class="page"><section class="page-banner">
+  <div class="page-banner-copy">
+    <p class="kicker">SEARCH TRAINS</p>
+    <h1>Find your train.</h1>
+    <p>Browse routes, train names and timings with a simple search experience.</p>
+  </div>
+  <div>
+    <img src="images/banner-search.png" alt="Girl searching for a train on her phone" loading="eager">
+    <span class="page-banner-label">VYSHNAVI RAILWAYS · SEARCH TRAINS</span>
+  </div>
+</section>
+
+<div class="page-head"><p class="kicker dark">SEARCH TRAINS</p><h1>Where are you<br><em>going next?</em></h1></div>
+<form id="searchForm" class="search-panel"><div><label>FROM</label><input id="from" required placeholder="e.g. Vijayawada"></div><button type="button" class="swap" onclick="swapStations()">⇄</button><div><label>TO</label><input id="to" required placeholder="e.g. Visakhapatnam"></div><div><label>DATE</label><input id="journeyDate" type="date" required></div><div><label>CLASS</label><select id="travelClass"><option>All Classes</option><option>Sleeper (SL)</option><option>AC 3 Tier (3A)</option><option>AC 2 Tier (2A)</option><option>AC First Class (1A)</option></select></div><button class="btn orange" type="submit">Search →</button></form>
+<div id="trainResults" class="train-list"></div></main><footer><span>© 2026 Vyshnavi Railways</span><span>Search • Compare • Reserve</span></footer><script src="js/script.js"></script></body></html>

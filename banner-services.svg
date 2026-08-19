@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 620">
+<rect width="1200" height="620" fill="#172A2D"/>
+<circle cx="1040" cy="80" r="210" fill="#234346"/>
+<text x="90" y="105" font-family="Arial" font-size="22" letter-spacing="5" fill="#74B8A5">VYSHNAVI RAILWAYS</text>
+<text x="90" y="170" font-family="Georgia" font-size="62" font-weight="700" fill="#F7F5EE">Everything you need.</text>
+<text x="90" y="220" font-family="Arial" font-size="22" fill="#C4D2CE">One place for your railway journey.</text>
+<!-- service cards -->
+<g>
+<rect x="90" y="290" width="220" height="190" rx="24" fill="#F7F5EE"/>
+<circle cx="150" cy="350" r="30" fill="#2A7F78"/><path d="M137 350h26M150 337v26" stroke="#fff" stroke-width="5"/>
+<text x="125" y="420" font-family="Arial" font-size="22" font-weight="700" fill="#172A2D">Search</text>
+<text x="125" y="450" font-family="Arial" font-size="15" fill="#667876">Find trains & routes</text>
+</g>
+<g>
+<rect x="335" y="290" width="220" height="190" rx="24" fill="#F7F5EE"/>
+<circle cx="395" cy="350" r="30" fill="#8D88A8"/><path d="M380 345h30M385 360h20" stroke="#fff" stroke-width="5"/>
+<text x="370" y="420" font-family="Arial" font-size="22" font-weight="700" fill="#172A2D">PNR</text>
+<text x="370" y="450" font-family="Arial" font-size="15" fill="#667876">Check your status</text>
+</g>
+<g>
+<rect x="580" y="290" width="220" height="190" rx="24" fill="#F7F5EE"/>
+<circle cx="640" cy="350" r="30" fill="#2A7F78"/><path d="M624 350l10 10 20-25" stroke="#fff" stroke-width="5" fill="none"/>
+<text x="615" y="420" font-family="Arial" font-size="22" font-weight="700" fill="#172A2D">Booking</text>
+<text x="615" y="450" font-family="Arial" font-size="15" fill="#667876">Plan your journey</text>
+</g>
+<g>
+<rect x="825" y="290" width="220" height="190" rx="24" fill="#F7F5EE"/>
+<circle cx="885" cy="350" r="30" fill="#8D88A8"/><path d="M870 340h30v24h-30zM876 333v12M894 333v12" stroke="#fff" stroke-width="4" fill="none"/>
+<text x="860" y="420" font-family="Arial" font-size="22" font-weight="700" fill="#172A2D">Support</text>
+<text x="860" y="450" font-family="Arial" font-size="15" fill="#667876">We're here to help</text>
+</g>
+</svg>

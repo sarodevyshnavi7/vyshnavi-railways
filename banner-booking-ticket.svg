@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 620">
+<rect width="1200" height="620" fill="#F4F1EA"/>
+<rect x="120" y="90" width="960" height="440" rx="30" fill="#fff" stroke="#D5E0DC" stroke-width="3"/>
+<rect x="120" y="90" width="960" height="100" rx="30" fill="#2A7F78"/>
+<text x="165" y="150" font-family="Arial" font-size="20" letter-spacing="3" fill="#DFF0EA">VYSHNAVI RAILWAYS</text>
+<text x="165" y="235" font-family="Arial" font-size="16" fill="#667876">E-TICKET · BOOKING CONFIRMED</text>
+<text x="165" y="300" font-family="Georgia" font-size="40" font-weight="700" fill="#172A2D">HYDERABAD → VISAKHAPATNAM</text>
+<text x="165" y="345" font-family="Arial" font-size="18" fill="#667876">Godavari Express · 12727 · AC 2 Tier</text>
+<line x1="165" y1="380" x2="820" y2="380" stroke="#D5E0DC" stroke-width="2"/>
+<text x="165" y="420" font-family="Arial" font-size="16" fill="#667876">Passenger</text>
+<text x="165" y="450" font-family="Arial" font-size="20" font-weight="700" fill="#172A2D">VYSHNAVI</text>
+<circle cx="930" cy="340" r="78" fill="#E9F2EF"/>
+<circle cx="930" cy="340" r="58" fill="#2A7F78"/>
+<path d="M895 340l22 22 48-52" stroke="#fff" stroke-width="12" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="855" y="450" font-family="Arial" font-size="16" font-weight="700" fill="#2A7F78">CONFIRMED</text>
+</svg>
